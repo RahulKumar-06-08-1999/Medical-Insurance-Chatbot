@@ -309,3 +309,5 @@ MIT License - See LICENSE file for details
 For issues and questions:
 - Backend: See `medicalChatbot/README.md`
 - Frontend: See `chatUI/ui_chatbot/README.md`
+
+[More applied AI projects by Rahul Kumar](https://github.com/RahulKumar-06-08-1999#trace-an-api-request)
